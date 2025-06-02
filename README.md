@@ -3,21 +3,6 @@
 <div style="display: flex;">
     <p>I am a dedicated Information Technology student pursuing the advanced Information Systems Programming course. My educational pursuit is underpinned by an unwavering enthusiasm for software development. This fervor propels me to consistently elevate my skill set and enrich my knowledge within the realm of programming and technology.</p>
 </div>
- <div align="center">
- <br>
- <img style="margin-right: 5px;" height="180em" src="https://github-readme-stats.vercel.app/api?username=GustavoAbreu01&show_icons=true&theme=radical"/>
- <img style="margin-right: 10px;"  height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=GustavoAbreu01&layout=compact&langs_count=7&theme=radical"/>
-     <img height="140em" src="https://raw.githubusercontent.com/gist/theAdityaNVS/f5b585d1082da2dffffea32434f37956/raw/7f9552d0a179b4f84059259fa878199e369b069c/GitHub-logo.gif" alt="Flareon">
-</div>
-<br>
-<div align="center">
-<a href="https://github.com/GustavoAbreu01/GustavoAbreu01">
-  <img align="center" src="https://github-readme-stats.vercel.app/api/pin/?username=GustavoAbreu01&repo=RogueFront-1&theme=radical" />
-</a>
-<a href="https://github.com/GustavoAbreu01/RogueFront-1">
-  <img align="center" src="https://github-readme-stats.vercel.app/api/pin/?username=GustavoAbreu01&repo=Termo-74&theme=radical" />
-</a>
-</div>
 <br>
 <br>
   <br>
