@@ -1,40 +1,51 @@
-<h1>Gustavo Abreu - Status</h1>
+<a href="https://gustavo-abreu.vercel.app"><img src="imagens/capa.svg" width="100%" alt="Gustavo Abreu. Eu construo sites, lojas e aplicativos que você entende. Meu portfólio é um prédio, e cada andar é um projeto."></a>
 
-<div style="display: flex;">
-    <p>I am a dedicated Information Technology student pursuing the advanced Information Systems Programming course. My educational pursuit is underpinned by an unwavering enthusiasm for software development. This fervor propels me to consistently elevate my skill set and enrich my knowledge within the realm of programming and technology.</p>
-</div>
-<br>
-<br>
-  <br>
- <h1>Contact</h1>
- <p>
-  <a href="https://www.instagram.com/gustavo_g_abreu/" target="_blank"><img src="https://img.shields.io/badge/-Instagram-%23E4405F?style=for-the-badge&logo=instagram&logoColor=white" target="_blank"></a> 
-  <a href="gustavoabreu012004@gmail.com"><img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" target="_blank"></a>
-  <a href="https://discord.com/channels/@me"><img src="https://img.shields.io/badge/Discord-5865F2.svg?style=for-the-badge&logo=Discord&logoColor=white" target="_blank"></a>
-  </p>
- <h1>Languages</h1> 
- <p>
-  <img src="https://img.shields.io/badge/HTML-239120?style=for-the-badge&logo=html5&logoColor=white">
-  <img src="https://img.shields.io/badge/CSS-239120?&style=for-the-badge&logo=css3&logoColor=white">
-  <img src="https://img.shields.io/badge/Spring-6DB33F?style=for-the-badge&logo=spring&logoColor=white">
-  <img src="https://img.shields.io/badge/Android-3DDC84?style=for-the-badge&logo=android&logoColor=white">
-  <img src="https://img.shields.io/badge/firebase-ffca28?style=for-the-badge&logo=firebase&logoColor=black">
-  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black">
-  <img src="https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=java&logoColor=white">
-  <img src="https://img.shields.io/badge/Angular-DD0031.svg?style=for-the-badge&logo=Angular&logoColor=white">
-  <img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB">
-  <img src="https://img.shields.io/badge/MariaDB-003545?style=for-the-badge&logo=mariadb&logoColor=white">
-  <img src="https://img.shields.io/badge/axios-671ddf?&style=for-the-badge&logo=axios&logoColor=white">
-  <img src="https://img.shields.io/badge/Spring_Security-6DB33F?style=for-the-badge&logo=Spring-Security&logoColor=white">
-  <img src="https://img.shields.io/badge/MySQL-00000F?style=for-the-badge&logo=mysql&logoColor=white">
-  </p>
- <h1>Skills</h1>
- <p>
-  <img src="https://img.shields.io/badge/Microsoft_Excel-217346?style=for-the-badge&logo=microsoft-excel&logoColor=white">
-  <img src="https://img.shields.io/badge/Microsoft_PowerPoint-B7472A?style=for-the-badge&logo=microsoft-powerpoint&logoColor=white">
-  <img src="https://img.shields.io/badge/Microsoft_Word-2B579A?style=for-the-badge&logo=microsoft-word&logoColor=white">
-  <img src="https://img.shields.io/badge/Microsoft_Office-D83B01?style=for-the-badge&logo=microsoft-office&logoColor=white">
- </p>
+<p align="center">
+  <a href="https://gustavo-abreu.vercel.app"><img src="imagens/botao-predio.svg" height="46" alt="Entrar no prédio"></a>
+  <a href="https://gustavo-abreu.vercel.app/texto"><img src="imagens/botao-texto.svg" height="46" alt="Ler em texto"></a>
+  <a href="https://www.linkedin.com/in/gustavo-abreu-178a48428/"><img src="imagens/botao-linkedin.svg" height="46" alt="LinkedIn"></a>
+  <a href="mailto:gustavoabreu012004@gmail.com"><img src="imagens/botao-email.svg" height="46" alt="E-mail"></a>
+</p>
 
-![snake gif](https://github.com/GustavoAbreu01/GustavoAbreu01/blob/output/github-contribution-grid-snake.gif)
+Oi, eu sou o Gustavo. Faço **sites, lojas virtuais e aplicativos**, do desenho da tela à arquitetura que fica por trás. Moro em Jaraguá do Sul, Santa Catarina, e atendo a distância, depois das 18h.
 
+Antes de desenhar, eu quero entender você: seus gostos, suas inspirações e o que precisa mudar no seu dia a dia.
+
+## Andares que você pode abrir
+
+<table>
+  <tr>
+    <td width="50%"><a href="https://cafe-passado.vercel.app"><img src="imagens/passado.webp" width="100%" alt="Site da Cafeteria Passado mudando da manhã para a tarde e para a noite"></a></td>
+    <td width="50%"><a href="https://discos-sulco.vercel.app"><img src="imagens/sulco.webp" width="100%" alt="Capas de disco da Loja Sulco virando enquanto o vinil gira"></a></td>
+  </tr>
+  <tr>
+    <td valign="top"><strong>Cafeteria Passado</strong><br>Cada café tem a sua hora, e a página passa da manhã à noite conforme você rola. Lata, saco e copo giram em 3D.<br><br><a href="https://cafe-passado.vercel.app">Abrir a cafeteria</a></td>
+    <td valign="top"><strong>Loja Sulco</strong><br>A rolagem é a mão no prato: a capa vira, o disco gira e a música responde. Tudo gerado em código.<br><br><a href="https://discos-sulco.vercel.app">Abrir a loja</a></td>
+  </tr>
+</table>
+
+Os dois são projetos conceito: marcas que eu inventei e levei do desenho ao código.
+
+## O que eu construo
+
+<table>
+  <tr>
+    <td width="50%" valign="top"><img src="imagens/icone-site.svg" width="56" height="56" alt=""><br><strong>Sites</strong><br>Para apresentar a empresa ou um produto</td>
+    <td width="50%" valign="top"><img src="imagens/icone-loja.svg" width="56" height="56" alt=""><br><strong>Lojas virtuais</strong><br>Do catálogo ao pedido</td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top"><img src="imagens/icone-aplicativo.svg" width="56" height="56" alt=""><br><strong>Aplicativos</strong><br>Para o trabalho do dia a dia</td>
+    <td width="50%" valign="top"><img src="imagens/icone-agente.svg" width="56" height="56" alt=""><br><strong>Sistemas e IA</strong><br>Arquitetura completa e agentes que ajudam a equipe</td>
+  </tr>
+</table>
+
+**Uso nos projetos:** Next, React, Three.js, Nest, Kubernetes e agentes de IA.<br>
+**Também já usei:** Java, Spring, Angular, Android, Firebase, MySQL e MariaDB.
+
+## Tem uma ideia?
+
+<img src="imagens/xion.webp" width="190" align="right" alt="Xion, uma gata tigrada, dormindo enrolada">
+
+São duas perguntas, e o site escreve a mensagem do WhatsApp para você: [contar minha ideia](https://gustavo-abreu.vercel.app/texto#contato).
+
+Se ninguém responder na hora, é a Xion no plantão. Era uma gata de rua, foi adotada e passa o dia dormindo enquanto o código compila.
