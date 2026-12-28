@@ -7,7 +7,7 @@
   <a href="mailto:gustavoabreu012004@gmail.com"><img src="imagens/botao-email.svg" height="46" alt="E-mail"></a>
 </p>
 
-Oi, eu sou o Gustavo. Faço **sites, lojas virtuais e aplicativos**, do desenho da tela à arquitetura que fica por trás. Moro em Jaraguá do Sul, Santa Catarina, e atendo a distância, depois das 18h.
+Olá, eu sou o Gustavo. Faço **sites, lojas virtuais e aplicativos**, do desenho da tela à arquitetura que fica por trás. Moro em Jaraguá do Sul, Santa Catarina, e atendo a distância, depois das 18h.
 
 Antes de desenhar, eu quero entender você: seus gostos, suas inspirações e o que precisa mudar no seu dia a dia.
 
